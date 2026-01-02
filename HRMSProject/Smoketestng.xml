@@ -1,0 +1,9 @@
+
+<suite name="Suite">
+  <test thread-count="5" name="SmokeTest">
+    <classes>
+      <class name="automationtestcases.NewTest"/>
+      <class name="automationtestcases.NewTest2"/>
+    </classes>
+  </test> <!-- SmokeTest -->
+</suite> <!-- Suite -->

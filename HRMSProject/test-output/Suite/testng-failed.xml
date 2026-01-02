@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <test thread-count="5" name="SmokeTest(failed)">
+    <classes>
+      <class name="automationtestcases.NewTest2">
+        <methods>
+          <include name="verifywelcomepage"/>
+          <include name="closeTheBrowser"/>
+          <include name="openTheBrowser"/>
+        </methods>
+      </class> <!-- automationtestcases.NewTest2 -->
+    </classes>
+  </test> <!-- SmokeTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->
