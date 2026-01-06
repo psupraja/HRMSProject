@@ -7,6 +7,8 @@ public class Testpimpage {
 	public static void deleteemployee()
 	{
 	System.out.println("Welcome to github");
+	System.out.println("Welcome to git");
+	
 	}
 
 }
