@@ -13,7 +13,7 @@ import com.microsoft.playwright.Playwright;
 public class NewTest {
 	Page driver;
   @Test
-  public void verifywelcomepage() {
+  public void verifywelcomepage() throws InterruptedException {
 	  
 	  //naviagate the application url
 	 driver.navigate("http://127.0.0.1/orangehrm-2.5.0.2/login.php");
@@ -31,6 +31,14 @@ public class NewTest {
 		  System.out.println("title verified not successfully");
 	  }*/
 	  Assert.assertEquals(title, "OrangeHRM - New Level of HR Management");
+	  System.out.println("title verified successfully");
+	  driver.locator("[name='txtUserName']").fill("playwright");
+	  driver.locator("[name='txtPassword']").fill("playwright");
+	  driver.locator("[name='Submit']").click();
+	  driver.locator("#pim").hover();
+	  //wait for 5sec
+	  Thread.sleep(5000);
+	  driver.locator("xpath=/html/body/div[4]/ul/li[2]/ul/li[2]/a/span").click();
   }
   @BeforeClass
   public void openTheBrowser() {
@@ -45,6 +53,7 @@ public class NewTest {
 
   @AfterClass
   public void closeTheBrowser() {
+	  
   }
 
 }
