@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="automationtestcases.Rightclick">
+      <class name="automationtestcases.Arrowfunctions">
         <methods>
           <include name="afterClass"/>
-          <include name="openTheBrowser"/>
-          <include name="rightclick"/>
+          <include name="opentheBrowser"/>
+          <include name="arrowactions"/>
         </methods>
-      </class> <!-- automationtestcases.Rightclick -->
+      </class> <!-- automationtestcases.Arrowfunctions -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
