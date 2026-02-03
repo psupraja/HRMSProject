@@ -55,7 +55,7 @@ public class ReadPRopertyfile {
 
 			 playwright = Playwright.create();
 			
-			 browser = playwright.firefox().launch(new BrowserType.LaunchOptions().setHeadless(false));
+			 browser = playwright.Firefox().launch(new BrowserType.LaunchOptions().setHeadless(false));
 			 driver=browser.newPage();
 
 		} else {

@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-27T13:56:11 IST" name="Default suite" finished-at="2026-01-27T13:56:32 IST" duration-ms="21019">
+  <suite started-at="2026-02-03T17:54:20 IST" name="Default suite" finished-at="2026-02-03T17:54:37 IST" duration-ms="16565">
     <groups>
     </groups>
-    <test started-at="2026-01-27T13:56:11 IST" name="Default test" finished-at="2026-01-27T13:56:32 IST" duration-ms="21019">
-      <class name="automationtestcases.NewTest">
-        <test-method is-config="true" signature="openTheBrowser()[pri:0, instance:automationtestcases.NewTest@34123d65]" started-at="2026-01-27T13:56:11 IST" name="openTheBrowser" finished-at="2026-01-27T13:56:25 IST" duration-ms="14121" status="PASS">
+    <test started-at="2026-02-03T17:54:20 IST" name="Default test" finished-at="2026-02-03T17:54:37 IST" duration-ms="16565">
+      <class name="automationtestcases.Checkandradiobutton">
+        <test-method is-config="true" signature="openthebrowser()[pri:0, instance:automationtestcases.Checkandradiobutton@34123d65]" started-at="2026-02-03T17:54:20 IST" name="openthebrowser" finished-at="2026-02-03T17:54:34 IST" duration-ms="13805" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- openTheBrowser -->
-        <test-method signature="verifywelcomepage()[pri:0, instance:automationtestcases.NewTest@34123d65]" started-at="2026-01-27T13:56:25 IST" name="verifywelcomepage" finished-at="2026-01-27T13:56:32 IST" duration-ms="6846" status="PASS">
+        </test-method> <!-- openthebrowser -->
+        <test-method signature="buttonactions()[pri:0, instance:automationtestcases.Checkandradiobutton@34123d65]" started-at="2026-02-03T17:54:34 IST" name="buttonactions" finished-at="2026-02-03T17:54:37 IST" duration-ms="2718" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifywelcomepage -->
-        <test-method is-config="true" signature="closeTheBrowser()[pri:0, instance:automationtestcases.NewTest@34123d65]" started-at="2026-01-27T13:56:32 IST" name="closeTheBrowser" finished-at="2026-01-27T13:56:32 IST" duration-ms="1" status="PASS">
+        </test-method> <!-- buttonactions -->
+        <test-method is-config="true" signature="closethebrowser()[pri:0, instance:automationtestcases.Checkandradiobutton@34123d65]" started-at="2026-02-03T17:54:37 IST" name="closethebrowser" finished-at="2026-02-03T17:54:37 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- closeTheBrowser -->
-      </class> <!-- automationtestcases.NewTest -->
+        </test-method> <!-- closethebrowser -->
+      </class> <!-- automationtestcases.Checkandradiobutton -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

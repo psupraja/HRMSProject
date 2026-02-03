@@ -6,27 +6,25 @@ import java.util.Properties;
 import com.microsoft.playwright.Browser;
 import com.microsoft.playwright.BrowserContext;
 import com.microsoft.playwright.BrowserType;
+import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
-
-
 public class Commonutils {
+	
 	public static Playwright playwright;
 	public static Browser browser;
-   public static BrowserContext context;
-  public static Page page;
-  public static Properties config;
-  public static FileInputStream fis;
-  public static Loginpage loginpage;
+    public static Page page;
+    public static Properties config;
+    public static FileInputStream fis;
+
 	public static void readPropertiesFile()
 	{
 		try
 		{
 	
-	
-		//>Access the config.properties file into working environment
+           //>Access the config.properties file into working environment
 
-				 fis = new FileInputStream(System.getProperty("user.dir")+"\\src\\main\\java\\com\\propertyFiles\\config.properties");
+				 fis = new FileInputStream(System.getProperty("user.dir")+"\\src\\main\\java\\config.properties");
 
 				//>Create the memory space for that config.properties file
 
@@ -68,17 +66,73 @@ public class Commonutils {
 			break;
 
 		default:
-			Testngutil.assertFail("Invalid browser name");
+			TestNGUtility.assertFail("Invalid browser name");
 		}
 
 	
-		page = browser.newPage();
+	   Page	page = browser.newPage();
 		page.navigate(config.getProperty("url"));
 		//return page;
-		
-		
-	}
-
-
-
+    }
+   
+  //-------findElement-----------------//
+      public static Locator findElement(String selector)
+      {
+    	  Locator element=null;
+      try
+      {
+    	 Locator page;
+		element=page.locator(selector);
+    	  
+      }
+      catch(Exception e)
+      {
+    	  TestNGUtility.assertFail(e.getMessage());
+      }  
+      return element;
+     }
+      //--------------enterValues------------------//
+      public static void enterValue(String selector,String value)
+      {
+    	  try
+    	  {
+    	  findElement("selector").clear();
+    	  findElement("selector").fill("value");
+      } catch(Exception e)
+    	  {
+    	  TestNGUtility.assertFail(e.getMessage());
+    	  }
+      }  
+    	 //---------------clickElement--------------// 
+      public static void clickElement(String selector)
+      {
+    	  try
+    	  {
+    		  findElement(selector);
+    		  
+    	  }catch(Exception e)
+    	  {
+    		  TestNGUtility.assertFail(e.getMessage());
+    	  }
+      }
+    	  
+    	  //---------------Get the Element-----------------//
+      public static String getElementText(String selector)
+      {
+    	  Locator elementtext;
+    	  
+    	  try
+    	  {
+            elementtext=findElement("selector")textContent();
+    	  }
+      
+    	  catch(Exception e)
+    	  {
+    	  
+    		  TestNGUtility.assertFail(e.getMessage());
+    	  }
+    	  
+    	  
+      }
+      
 }

@@ -1,58 +1,55 @@
 package com.pages;
 
-public class LoginPage {
+import com.util.Commonutils;
+import com.util.TestNGUtility;
+
+public class LoginPage
+{
 
     // Locators (NON-static)
     private String usernameInputLocator="input[name='txtUserName']";
     private String passwordInputLocator="input[name='txtPassword']";
-    private String loginButtonLocator="input[name='Submit']";
-    private String welcomeTextLocator= "xpath=//li[text()='Welcome selenium']";
-    private String logoutLocator= "xpath=//li[text()='Logout']";
+    private String loginInputLocator="input[name='Submit]";
+    private String verifywelcomeInputLocator="xpath=/html/body/div[3]/ul/li[1']";
+    private String clickonlogout="xpath=/html/body/div[3]/ul/li[3]/a";
 
-    /*
-    // Constructor
-    public LoginPage(Page page) {
-        this.page = page;
-
-        usernameInputLocator = "input[name='txtUserName']";
-        passwordInputLocator ="input[name='txtPassword']";
-        loginButtonLocator ="input[name='Submit']";
-        welcomeTextLocator = "xpath=//li[text()='Welcome selenium']";
-        logoutLocator = "xpath=//li[text()='Logout']";
-    }
-*/
-    // ---------------- Helping functions ----------------
-
-    public void login() {
-        try {
-            CommonUtils.enterValue(enterUsername(), "selenium");
-            CommonUtils.enterValue(enterPassword(), "selenium");
-            CommonUtils.clickElement(clickLoginButton());
-        } catch (Exception e) {
-            TestNGUtility.assertFail(e.getMessage());
-        }
-    }
-
-    public String enterUsername() {
-        return usernameInputLocator;
-    }
-
-    public String enterPassword() {
-        return passwordInputLocator;
-    }
-
-    public String clickLoginButton() {
-        return loginButtonLocator;
-    }
-
-    public String getWelcomeText() {
-        return welcomeTextLocator;
-    }
-
-    public String clickLogout() {
-        return logoutLocator;
-    }
+     public String enterusername()
+     {
+           return usernameInputLocator;
+     }
+     public String enterpassword()
+     {
+    	 return passwordInputLocator;
+     }
+     public String clickonlogin()
+     {
+    	 return loginInputLocator;
+     }
+     public String verifyWelcomePage()
+     {
+    	 return verifywelcomeInputLocator;
+     }
+     public String clickonlogout()
+     {
+    	 return clickonlogout;
+ 
+     }
 }
-
-
+//------------------Helping Functions--------------------------//
+public void login()
+{
+	try
+	{
+		Commonutils.enterValue(enterusername(),"playwright");
+		Commonutils.enterValue(enterpassword(),"playwright");
+		Commonutils.clickElement(clickonlogin());
+		Commonutils.verifyWelcomePage();
+	}
+	
+catch(Exception e)
+{
+	TestNGUtility.assertFail(e.getMessage());
+}
+     
+     }
 }
